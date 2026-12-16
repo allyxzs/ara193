@@ -1,0 +1,21 @@
+{
+  "mundo": {
+    "nome": "Corredor das estrelas",
+    "largura": 8,
+    "altura": 5,
+    "paredes": [[3, 1], [3, 2], [3, 3]],
+    "estrelas": [[2, 2], [5, 2], [7, 2]],
+    "inicio": { "x": 0, "y": 2, "direcao": "leste" }
+  },
+  "programa": [
+    { "tipo": "repetir", "vezes": 2, "blocos": [{ "tipo": "mover" }] },
+    { "tipo": "virar", "lado": "esquerda" },
+    { "tipo": "repetir", "vezes": 2, "blocos": [{ "tipo": "mover" }] },
+    { "tipo": "virar", "lado": "direita" },
+    { "tipo": "repetir", "vezes": 3, "blocos": [{ "tipo": "mover" }] },
+    { "tipo": "virar", "lado": "direita" },
+    { "tipo": "repetir", "vezes": 2, "blocos": [{ "tipo": "mover" }] },
+    { "tipo": "virar", "lado": "esquerda" },
+    { "tipo": "repetir", "vezes": 2, "blocos": [{ "tipo": "mover" }] }
+  ]
+}
