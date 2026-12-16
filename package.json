@@ -1,0 +1,15 @@
+{
+  "name": "ara193-programacao-para-criancas",
+  "version": "1.0.0",
+  "description": "Blocos de encaixe, jogos e lógica para os pequenos: guie o robozinho até as estrelas, tudo local e sem dependências.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": { "node": ">=22.18" },
+  "scripts": {
+    "demo": "node src/main.ts demo",
+    "grafico": "node src/main.ts grafico",
+    "serve": "node src/main.ts serve",
+    "test": "node --test tests/*.test.ts"
+  }
+}
